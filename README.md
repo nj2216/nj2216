@@ -1,10 +1,10 @@
-<h1 align="center">Hey there! 👋 I'm <a href="https://njeevan.vercel.app" target="_blank">Jeevan N</a></h1>
+<h1 align="center">Hey there! 👋 I'm <a href="https://njeevan.is-a.dev" target="_blank">Jeevan N</a></h1>
 <h3 align="center">Just a guy who thinks he can do something better than others — but hey, I’ve been right a few times. 😎</h3>
 
 <p align="center">
   💻 Software & Game Developer <br/>
   🎓 BSc Computer Science Student <br/>
-  🌐 <a href="https://njeevan.vercel.app" target="_blank">njeevan.vercel.app</a>
+  🌐 <a href="https://njeevan.is-a.dev" target="_blank">njeevan.is-a.dev</a>
 </p>
 
 ---
