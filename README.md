@@ -4,7 +4,7 @@
 <p align="center">
   💻 Software & Game Developer <br/>
   🎓 BSc Computer Science Student <br/>
-  🌐 <a href="https://njeevan.is-a.dev" target="_blank">njeevan.is-a.dev</a>
+  🌐 <a href="https://njeevan.vercel.app" target="_blank">njeevan.vercel.app</a>
 </p>
 
 ---
