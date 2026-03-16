@@ -1,109 +1,78 @@
-<h1 align="center">Hey there! 👋 I'm <a href="https://njeevan.is-a.dev" target="_blank">Jeevan N</a></h1>
-<h3 align="center">Just a guy who thinks he can do something better than others — but hey, I’ve been right a few times. 😎</h3>
+# Jeevan N
 
-<p align="center">
-  💻 Software & Game Developer <br/>
-  🎓 BSc Computer Science Student <br/>
-  🌐 <a href="https://njeevan.vercel.app" target="_blank">njeevan.vercel.app</a>
-</p>
+BSc Computer Science · Software & Game Developer · [njeevan.vercel.app](https://njeevan.vercel.app)
 
 ---
 
-### 🧠 About Me
-👀 I’m interested in **Software Development** and **Game Development**  
-🌱 Currently learning **Computer Architecture** and **Python Full-Stack Development**  
-💞️ Open to collaborate on **any Python-based project**  
-📫 Reach me on **[LinkedIn](https://linkedin.com/in/nj2216)**  
-😄 Pronouns: **he/him**  
-⚡ Fun fact: I don’t like snakes... yet I’m a Python developer. 😇  
+## OpenRVBench
 
-😁 Check out my recent project — **MedPlay**, a web-based LAN media player built with Flask + Python.  
-If you need someone who can code and tell a terrible (but lovable) joke, I’m your person 😄  
-Let’s make something awesome together!
+Open-source benchmark suite for RISC-V hardware — CPU, vector (RVV), memory, crypto, storage, network, AI, and thermal. Built for boards like the Orange Pi RV2 and VisionFive 2.
 
----
+```bash
+curl -fsSL https://raw.githubusercontent.com/nj2216/openrvbench/main/scripts/install.sh | bash
+openrvbench run all
+```
 
-### 🧩 Tech Stack
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,python,flask,django,nodejs,cpp,java,git,vercel,linux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,python,flask,django,nodejs,cpp,java,git,vercel,linux&theme=light" />
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,python,flask,django,nodejs,cpp,java,git,vercel,linux" alt="Tech Stack Icons" />
-  </picture>
-</p>
+[![OpenRVBench](https://img.shields.io/badge/OpenRVBench-v1.0.0-6ee7b7?style=flat-square&logo=github)](https://github.com/nj2216/openrvbench)
+[![RISC-V](https://img.shields.io/badge/RISC--V-rv64gcv-fcd34d?style=flat-square)](https://riscv.org)
+[![License: MIT](https://img.shields.io/badge/license-MIT-a5b4fc?style=flat-square)](https://github.com/nj2216/openrvbench/blob/main/LICENSE)
 
 ---
 
-### 🚀 Featured Projects
+## CineCut
 
-| 💡 Project | 🧾 Description | 🧰 Stack |
-|-------------|----------------|----------|
-| 🎵 **MedPlay** | Web-based media player | Flask, Python, JS |
-| 🩺 **Healthcare Dashboard** *(Private)* | Health monitoring & analytics dashboard | TypeScript, React |
-| 🧩 **Jvincipy** | Python DSL to write HTML using objects | Python |
-| 🪄 **Jyinit** | Cookiecutter-style project scaffolder | Python |
-| 🌐 **MyPortfolio** | Personal portfolio site | TypeScript, Next.js |
-| ⚙️ **Precheck.in** | Lightweight web project | JavaScript |
+Desktop app for trimming movie scenes, censoring audio, and filtering subtitle content — built with Electron, React, and FFmpeg.
 
----
+| Layer | Technology |
+|-------|-----------|
+| Desktop shell | Electron 30 |
+| UI | React 18 + Vite |
+| State | Zustand |
+| Video | FFmpeg via fluent-ffmpeg |
+| Subtitles | Custom SRT parser |
+| Build | electron-vite |
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nj2216&show_icons=true&theme=radical&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=nj2216&show_icons=true&theme=default&hide_border=true" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nj2216&show_icons=true&theme=radical&hide_border=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=nj2216&theme=radical&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=nj2216&theme=default&hide_border=true" />
-    <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=nj2216&theme=radical&hide_border=true" />
-  </picture>
-</p>
+[![CineCut](https://img.shields.io/badge/CineCut-Electron-47848F?style=flat-square&logo=electron&logoColor=white)](https://github.com/nj2216/cinecut)
 
 ---
 
-### 🌱 Currently Working On
-- ⚙️ **SaiRaksha** – Cloud-based wearable health monitoring system  
-- ☁️ Learning **Cloud & Edge AI**  
-- 🎨 Improving my portfolio UI  
-- 🧠 Expanding my Python full-stack skillset  
+## Projects
+
+| | Project | Stack |
+|--|---------|-------|
+| 🔬 | **[OpenRVBench](https://github.com/nj2216/openrvbench)** — RISC-V benchmark suite | C++17, Python, CMake |
+| 🎬 | **[CineCut](https://github.com/nj2216/cinecut)** — movie scene editor & censorship tool | Electron, React, FFmpeg |
+| 🧠 | **[riscv-binary-intelligence](https://github.com/nj2216/riscv-binary-intelligence)** — RISC-V binary analysis toolkit | Python, FastAPI, ELF |
+| 🎵 | **MedPlay** — web-based LAN media player | Flask, Python, JS |
+| 🧩 | **[Jvincipy](https://github.com/nj2216/jvincipy)** — write HTML with Python objects | Python |
+| 🪄 | **[Jyinit](https://github.com/nj2216/jyinit)** — project scaffolder | Python |
+| 🩺 | **Healthcare Dashboard** *(private)* — health monitoring & analytics | TypeScript, React |
+| ⚙️ | **SaiRaksha** *(in progress)* — cloud wearable health monitor | Python, Edge AI |
 
 ---
 
-### 📫 Connect with Me
+## Stack
 
-<p align="center">
-  <a href="https://njeevan.vercel.app" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Website-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Website-white?style=for-the-badge&logo=vercel&logoColor=black" />
-    <img alt="Website" src="https://img.shields.io/badge/Website-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </picture>
-  </a>
-
-  <a href="https://www.linkedin.com/in/nj2216/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </picture>
-  </a>
-
-  <a href="https://github.com/nj2216/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-white?style=for-the-badge&logo=github&logoColor=black" />
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </picture>
-  </a>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-<h3 align="center">⚡ Fun Fact</h3>
-<p align="center">I don’t like snakes, yet I code Python every day. Life’s full of contradictions. 🐍</p>
+## Currently
+
+- Shipping **OpenRVBench v1.0** to the RISC-V community
+- Building **riscv-binary-intelligence** — ELF parsing, ISA detection, binary analysis
+- Building **SaiRaksha** — cloud-based wearable health monitoring
+- Learning **Cloud & Edge AI**
 
 ---
+
+[LinkedIn](https://linkedin.com/in/nj2216) · [Website](https://njeevan.vercel.app) · [GitHub](https://github.com/nj2216)
