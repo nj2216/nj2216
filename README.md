@@ -4,6 +4,26 @@ BSc Computer Science · Software & Game Developer · [njeevan.vercel.app](https:
 
 ---
 
+## Linux Internals Practice
+
+Hands-on exploration of Linux kernel subsystems from userspace — process lifecycle, signal handling, and raw syscall-level I/O, built one primitive at a time with no libc wrappers where it matters.
+
+```bash
+git clone https://github.com/nj2216/linux-programs
+cd linux-internals-practice && make
+```
+
+[![Linux Internals](https://img.shields.io/badge/Linux-Internals-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/nj2216/linux-internals-practice)
+[![C](https://img.shields.io/badge/C-POSIX-00599C?style=flat-square&logo=c&logoColor=white)](https://github.com/nj2216/linux-internals-practice)
+[![License: MIT](https://img.shields.io/badge/license-MIT-a5b4fc?style=flat-square)](https://github.com/nj2216/linux-internals-practice/blob/main/LICENSE)
+
+**Covered so far:**
+- **Process subsystem** — zombie & orphan processes, worker children, parent-child exit codes
+- **Signals** — `sigaction()` rewrite, advanced signal handling
+- **Syscalls** — `cat`, `cp`, `wc` reimplemented with raw `open()`/`read()`/`write()`/`lseek()`
+
+---
+
 ## OpenRVBench
 
 Open-source benchmark suite for RISC-V hardware — CPU, vector (RVV), memory, crypto, storage, network, AI, and thermal. Built for boards like the Orange Pi RV2 and VisionFive 2.
@@ -40,6 +60,7 @@ Desktop app for trimming movie scenes, censoring audio, and filtering subtitle c
 
 | | Project | Stack |
 |--|---------|-------|
+| 🐧 | **[linux-internals-practice](https://github.com/nj2216/linux-programs)** — kernel subsystems from scratch (processes, signals, syscalls) | C, POSIX |
 | 🔬 | **[OpenRVBench](https://github.com/nj2216/openrvbench)** — RISC-V benchmark suite | C++17, Python, CMake |
 | 🎬 | **[CineCut](https://github.com/nj2216/cinecut)** — movie scene editor & censorship tool | Electron, React, FFmpeg |
 | 🧠 | **[riscv-binary-intelligence](https://github.com/nj2216/riscv-binary-intelligence)** — RISC-V binary analysis toolkit | Python, FastAPI, ELF |
@@ -68,10 +89,10 @@ Desktop app for trimming movie scenes, censoring audio, and filtering subtitle c
 
 ## Currently
 
+- Exploring the **Linux kernel** and its subsystems — process management, signals, and syscalls, from the ground up
 - Shipping **OpenRVBench v1.0** to the RISC-V community
 - Building **riscv-binary-intelligence** — ELF parsing, ISA detection, binary analysis
 - Building **SaiRaksha** — cloud-based wearable health monitoring
-- Learning **Cloud & Edge AI**
 
 ---
 
