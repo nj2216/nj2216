@@ -10,7 +10,7 @@ Hands-on exploration of Linux kernel subsystems from userspace — process lifec
 
 ```bash
 git clone https://github.com/nj2216/linux-programs
-cd linux-internals-practice && make
+cd linux-programs && tree
 ```
 
 [![Linux Internals](https://img.shields.io/badge/Linux-Internals-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/nj2216/linux-internals-practice)
