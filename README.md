@@ -13,9 +13,8 @@ git clone https://github.com/nj2216/linux-programs
 cd linux-programs && tree
 ```
 
-[![Linux Internals](https://img.shields.io/badge/Linux-Internals-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/nj2216/linux-internals-practice)
-[![C](https://img.shields.io/badge/C-POSIX-00599C?style=flat-square&logo=c&logoColor=white)](https://github.com/nj2216/linux-internals-practice)
-[![License: MIT](https://img.shields.io/badge/license-MIT-a5b4fc?style=flat-square)](https://github.com/nj2216/linux-internals-practice/blob/main/LICENSE)
+[![Linux Internals](https://img.shields.io/badge/Linux-Internals-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/nj2216/linux-programs)
+[![C](https://img.shields.io/badge/C-POSIX-00599C?style=flat-square&logo=c&logoColor=white)](https://github.com/nj2216/linux-programs)
 
 **Covered so far:**
 - **Process subsystem** — zombie & orphan processes, worker children, parent-child exit codes
