@@ -1,6 +1,6 @@
 # Jeevan N
 
-BSc Computer Science · Software & Game Developer · [njeevan.vercel.app](https://njeevan.vercel.app)
+Systems programmer & indie dev — RISC-V benchmarking, Linux kernel internals, and the occasional multiplayer game. [njeevan.vercel.app](https://njeevan.vercel.app)
 
 ---
 
@@ -38,6 +38,25 @@ openrvbench run all
 
 ---
 
+## Sabotage Studio
+
+Browser-based asymmetric multiplayer party game with a host-authoritative peer-to-peer architecture — no server relay for game state.
+
+```bash
+git clone https://github.com/nj2216/sabostudio
+cd sabostudio && npm install
+```
+
+| Layer | Technology |
+|-------|-----------|
+| Networking | PeerJS (P2P, host-authoritative) |
+| Client | TypeScript |
+| Architecture | Lobby → Game state machine |
+
+[![Sabotage Studio](https://img.shields.io/badge/Sabotage_Studio-PeerJS-c084fc?style=flat-square&logo=javascript&logoColor=white)](https://github.com/nj2216/sabostudio)
+
+---
+
 ## CineCut
 
 Desktop app for trimming movie scenes, censoring audio, and filtering subtitle content — built with Electron, React, and FFmpeg.
@@ -61,6 +80,7 @@ Desktop app for trimming movie scenes, censoring audio, and filtering subtitle c
 |--|---------|-------|
 | 🐧 | **[linux-internals-practice](https://github.com/nj2216/linux-programs)** — kernel subsystems from scratch (processes, signals, syscalls) | C, POSIX |
 | 🔬 | **[OpenRVBench](https://github.com/nj2216/openrvbench)** — RISC-V benchmark suite | C++17, Python, CMake |
+| 🕹️ | **[Sabotage Studio](https://github.com/nj2216/sabostudio)** — asymmetric multiplayer party game | TypeScript, PeerJS |
 | 🎬 | **[CineCut](https://github.com/nj2216/cinecut)** — movie scene editor & censorship tool | Electron, React, FFmpeg |
 | 🧠 | **[riscv-binary-intelligence](https://github.com/nj2216/riscv-binary-intelligence)** — RISC-V binary analysis toolkit | Python, FastAPI, ELF |
 | 🎵 | **MedPlay** — web-based LAN media player | Flask, Python, JS |
@@ -92,6 +112,12 @@ Desktop app for trimming movie scenes, censoring audio, and filtering subtitle c
 - Shipping **OpenRVBench v1.0** to the RISC-V community
 - Building **riscv-binary-intelligence** — ELF parsing, ISA detection, binary analysis
 - Building **SaiRaksha** — cloud-based wearable health monitoring
+
+---
+
+## Code Boole Studio
+
+Freelance dev studio for web & app builds — Next.js sites, React Native apps, custom client work. [codebooolestudio](https://njeevan.vercel.app)
 
 ---
 
