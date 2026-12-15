@@ -15,7 +15,6 @@ I work close to the hardware: compiler passes, Linux internals and RISC-V perfor
 | | |
 |---|---|
 | **Studying** | B.S. (Hons) Computer Science, final year, SSSIHL |
-| **Role** | Network administrator, SSSIHL |
 | **Final-year project** | Dynamic binary instrumentation with DynamoRIO |
 | **Studio** | Founder, Code Boole Studio (freelance and creative coding) |
 
